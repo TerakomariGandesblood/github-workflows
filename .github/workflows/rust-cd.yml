@@ -34,6 +34,4 @@ jobs:
         uses: taiki-e/upload-rust-binary-action@v1
         with:
           bin: ${{ inputs.bin }}
-          zip: all
-          tar: none
           token: ${{ secrets.GITHUB_TOKEN }}
